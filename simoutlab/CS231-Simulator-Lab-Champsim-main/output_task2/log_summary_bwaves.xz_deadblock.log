@@ -1,0 +1,108 @@
+
+*** ChampSim Multicore Out-of-Order Simulator ***
+
+Warmup Instructions: 25000000
+Simulation Instructions: 50000000
+Number of CPUs: 1
+Off-chip DRAM Size: 4 GiB Channels: 1 Width: 64-bit Data Rate: 3200 MT/s
+
+VirtualMemory physical capacity: 4293914624 num_ppages: 1048319
+VirtualMemory page size: 4096 log2_page_size: 12
+
+CPU 0 runs ../traces//bwaves.xz
+CPU 0 Bimodal branch predictor
+Basic BTB sets: 1024 ways: 8 indirect buffer size: 4096 RAS size: 64
+Heartbeat CPU 0 instructions: 10000003 cycles: 3642281 heartbeat IPC: 2.74553 cumulative IPC: 2.74553 (Simulation time: 0 hr 0 min 58 sec) 
+Heartbeat CPU 0 instructions: 20000001 cycles: 7284426 heartbeat IPC: 2.74563 cumulative IPC: 2.74558 (Simulation time: 0 hr 2 min 2 sec) 
+
+Warmup complete CPU 0 instructions: 25000002 cycles: 9105481 (Simulation time: 0 hr 2 min 35 sec) 
+
+Heartbeat CPU 0 instructions: 30000003 cycles: 23270697 heartbeat IPC: 0.625537 cumulative IPC: 0.352977 (Simulation time: 0 hr 4 min 18 sec) 
+Heartbeat CPU 0 instructions: 40000001 cycles: 51595670 heartbeat IPC: 0.353045 cumulative IPC: 0.353023 (Simulation time: 0 hr 7 min 49 sec) 
+Heartbeat CPU 0 instructions: 50000001 cycles: 79862422 heartbeat IPC: 0.353773 cumulative IPC: 0.353322 (Simulation time: 0 hr 10 min 30 sec) 
+Heartbeat CPU 0 instructions: 60000002 cycles: 108079211 heartbeat IPC: 0.354399 cumulative IPC: 0.353629 (Simulation time: 0 hr 12 min 28 sec) 
+Heartbeat CPU 0 instructions: 70000002 cycles: 136045944 heartbeat IPC: 0.357568 cumulative IPC: 0.354497 (Simulation time: 0 hr 14 min 31 sec) 
+Finished CPU 0 instructions: 50000000 cycles: 140922558 cumulative IPC: 0.354805 (Simulation time: 0 hr 15 min 28 sec) 
+
+ChampSim completed all CPUs
+
+Region of Interest Statistics
+
+CPU 0 cumulative IPC: 0.354805 instructions: 50000000 cycles: 140922558
+cpu0_DTLB TOTAL     ACCESS:   15706726  HIT:   15648575  MISS:      58151
+cpu0_DTLB LOAD      ACCESS:   14596632  HIT:   14548160  MISS:      48472
+cpu0_DTLB RFO       ACCESS:    1110094  HIT:    1100415  MISS:       9679
+cpu0_DTLB PREFETCH  ACCESS:          0  HIT:          0  MISS:          0
+cpu0_DTLB WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+cpu0_DTLB TRANSLATION ACCESS:          0  HIT:          0  MISS:          0
+cpu0_DTLB PREFETCH  REQUESTED:          0  ISSUED:          0  USEFUL:          0  USELESS:          0
+cpu0_DTLB AVERAGE MISS LATENCY: 73.6299 cycles
+cpu0_DTLB MSHR FULL EVENTS: 0 MSHR MERGE EVENTS: 63517
+cpu0_ITLB TOTAL     ACCESS:    4406320  HIT:    4406320  MISS:          0
+cpu0_ITLB LOAD      ACCESS:    4406320  HIT:    4406320  MISS:          0
+cpu0_ITLB RFO       ACCESS:          0  HIT:          0  MISS:          0
+cpu0_ITLB PREFETCH  ACCESS:          0  HIT:          0  MISS:          0
+cpu0_ITLB WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+cpu0_ITLB TRANSLATION ACCESS:          0  HIT:          0  MISS:          0
+cpu0_ITLB PREFETCH  REQUESTED:          0  ISSUED:          0  USEFUL:          0  USELESS:          0
+cpu0_ITLB AVERAGE MISS LATENCY: -nan cycles
+cpu0_ITLB MSHR FULL EVENTS: 0 MSHR MERGE EVENTS: 0
+cpu0_STLB TOTAL     ACCESS:      58151  HIT:      43308  MISS:      14843
+cpu0_STLB LOAD      ACCESS:      48472  HIT:      34009  MISS:      14463
+cpu0_STLB RFO       ACCESS:       9679  HIT:       9299  MISS:        380
+cpu0_STLB PREFETCH  ACCESS:          0  HIT:          0  MISS:          0
+cpu0_STLB WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+cpu0_STLB TRANSLATION ACCESS:          0  HIT:          0  MISS:          0
+cpu0_STLB PREFETCH  REQUESTED:          0  ISSUED:          0  USEFUL:          0  USELESS:          0
+cpu0_STLB AVERAGE MISS LATENCY: 253.43 cycles
+cpu0_STLB MSHR FULL EVENTS: 0 MSHR MERGE EVENTS: 0
+cpu0_L1D TOTAL     ACCESS:   15822229  HIT:   14821697  MISS:    1000532
+cpu0_L1D LOAD      ACCESS:   13029218  HIT:   12053969  MISS:     975249
+cpu0_L1D RFO       ACCESS:    2778168  HIT:    2753806  MISS:      24362
+cpu0_L1D PREFETCH  ACCESS:          0  HIT:          0  MISS:          0
+cpu0_L1D WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+cpu0_L1D TRANSLATION ACCESS:      14843  HIT:      13922  MISS:        921
+cpu0_L1D PREFETCH  REQUESTED:          0  ISSUED:          0  USEFUL:          0  USELESS:          0
+cpu0_L1D AVERAGE MISS LATENCY: 1133.3 cycles
+cpu0_L1D MSHR FULL EVENTS: 20938993 MSHR MERGE EVENTS: 1072793
+cpu0_L2C TOTAL     ACCESS:    1025270  HIT:      75084  MISS:     950186
+cpu0_L2C LOAD      ACCESS:     975249  HIT:      49460  MISS:     925789
+cpu0_L2C RFO       ACCESS:      24362  HIT:          0  MISS:      24362
+cpu0_L2C PREFETCH  ACCESS:          0  HIT:          0  MISS:          0
+cpu0_L2C WRITEBACK ACCESS:      24738  HIT:      24738  MISS:          0
+cpu0_L2C TRANSLATION ACCESS:        921  HIT:        886  MISS:         35
+cpu0_L2C PREFETCH  REQUESTED:          0  ISSUED:          0  USEFUL:          0  USELESS:          0
+cpu0_L2C AVERAGE MISS LATENCY: 1182.31 cycles
+cpu0_L2C MSHR FULL EVENTS: 0 MSHR MERGE EVENTS: 0
+LLC TOTAL     ACCESS:    1900372  HIT:      19134  MISS:     931052
+LLC LOAD      ACCESS:     925789  HIT:      19134  MISS:     906655
+LLC RFO       ACCESS:      24362  HIT:          0  MISS:      24362
+LLC PREFETCH  ACCESS:          0  HIT:          0  MISS:          0
+LLC WRITEBACK ACCESS:     950186  HIT:          0  MISS:     950186
+LLC TRANSLATION ACCESS:         35  HIT:          0  MISS:         35
+LLC PREFETCH  REQUESTED:          0  ISSUED:          0  USEFUL:          0  USELESS:          0
+LLC AVERAGE MISS LATENCY: 0 cycles
+LLC MSHR FULL EVENTS: 0 MSHR MERGE EVENTS: 0
+CPU0MSHR FULL: 
+
+DRAM Statistics
+ CHANNEL 0
+ RQ ROW_BUFFER_HIT:        188  ROW_BUFFER_MISS:     930864
+ DBUS AVG_CONGESTED_CYCLE:    3.99921
+ WQ ROW_BUFFER_HIT:       5064  ROW_BUFFER_MISS:      19710  FULL:          0
+
+Summary: DRAM events
+Added_to_RQ : 931052
+Added_to_WQ : 24774
+ DBUS congested total cycle: 4181587
+ DBUS delay total cycle: 1161167575
+
+CPU 0 Branch Prediction Accuracy: 62.4636% MPKI: 9.36958 Average ROB Occupancy at Mispredict: 291.127
+Branch type MPKI
+BRANCH_DIRECT_JUMP: 0
+BRANCH_INDIRECT: 0
+BRANCH_CONDITIONAL: 9.36958
+BRANCH_DIRECT_CALL: 0
+BRANCH_INDIRECT_CALL: 0
+BRANCH_RETURN: 0
+
